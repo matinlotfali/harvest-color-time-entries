@@ -3,6 +3,7 @@
 // @namespace    matin.harvest.colors
 // @version      4.0
 // @description  Gives every project its own pastel colour in the Harvest timesheet Calendar, Day and Week views. A new project is given the least-used colour the first time it appears and keeps it, so no two projects share a colour until the palette runs out, and colours are stable across views and weeks.
+// @license      MIT
 // @match        https://*.harvestapp.com/time*
 // @downloadURL  https://raw.githubusercontent.com/matinlotfali/harvest-color-time-entries/main/harvest-color-time-entries-per-project.user.js
 // @updateURL    https://raw.githubusercontent.com/matinlotfali/harvest-color-time-entries/main/harvest-color-time-entries-per-project.user.js
